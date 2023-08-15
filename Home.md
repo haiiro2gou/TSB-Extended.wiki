@@ -1,2 +1,2 @@
-# TSB-expanded Wiki
+# TSB-Extended Wiki
 時間に余裕ができれば、追加要素についての情報を載せていこうと考えています。
